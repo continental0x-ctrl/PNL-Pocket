@@ -1,0 +1,6 @@
+# secrets and build output
+tools/ota_private.pem
+*.pem
+firmware/.pio/
+.pio/
+__pycache__/
